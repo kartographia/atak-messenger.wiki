@@ -1,4 +1,3 @@
-# ATAK Notes
 This page is for general info and links regarding ATAK
 
 ## ATAK
